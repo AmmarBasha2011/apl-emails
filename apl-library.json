@@ -3,7 +3,7 @@
  "package": "emails",
  "version": "1.0.0",
  "title": "مكتبة emails للغة APL",
- "description": "مكتبة emails للغة APL. كلمات عربية للغة APL تلف حزمة emails.",
+ "description": "بناء رسائل البريد وإرسالها بأسماء عربية: خلفيات SMTP وحالات الاستجابة.",
  "entry": "emails_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
